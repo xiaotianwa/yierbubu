@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+work/
+*.log
+.env
+.env.*
+.pytest_cache/
+.ruff_cache/
+.coverage
+profile.json
+Thumbs.db
